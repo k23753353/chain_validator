@@ -4,3 +4,5 @@ counter = 0  # Initial counter
 nonce = random.randint(1, 1000)  # Random nonce for security
 
 plugins = []  # Plugin support
+
+is_valid = True  # Transaction validation flag
