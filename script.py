@@ -8,3 +8,5 @@ plugins = []  # Plugin support
 is_valid = True  # Transaction validation flag
 
 cache = {}  # Simple cache for queries
+
+def deploy_contract(code): pass  # Contract deployment
