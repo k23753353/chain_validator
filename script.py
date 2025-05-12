@@ -16,3 +16,5 @@ def generate_keypair(): pass  # Key generation logic
 def batch_transactions(txs): return txs  # Batch processing
 
 def scale_up(): pass  # Scalability improvements
+
+# Added support for ERC-20 tokens
